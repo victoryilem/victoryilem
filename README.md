@@ -1,19 +1,21 @@
-# Hey there! I am Victory
-
 ## About me 👩🏾‍🎓
 
-I recently earned my Master’s in Business Analytics from Carnegie Mellon University (2026). My background in accounting and finance sparked my interest in business analytics and the role data plays in helping businesses make better decisions. I enjoy exploring complex problems, finding the story within the data, and turning those insights into meaningful solutions. 
+I'm an analyst with a strong background in accounting, finance, and business analytics. I enjoy turning complex financial and operational data into actionable insights that drive better business decisions.
 
-Outside of work, I enjoy photography 📸 because there’s so much the human eye misses that a camera captures. I also enjoy solving logic murdles in my free time!
+My experience spans financial modeling, demand forecasting, data visualization, process automation, and database management. With a Master’s in Business Analytics from Carnegie Mellon University, I combine my business acumen with technical skills in Python, SQL, Excel, Power BI, and Tableau to solve real-world business problems.
+
+I'm naturally curious and enjoy exploring complex problems, uncovering the stories hidden within data, and translating insights into meaningful solutions.
+
+Outside of work, I enjoy photography 📸 because there’s so much the human eye misses that a camera captures. I also love solving logic Murdles — apparently, my love for problem-solving extends beyond data!
 
 
 - Portfolio: https://victoryilem.vercel.app/
 - LinkedIn: https://www.linkedin.com/in/victory-ilem-iyam-262b91261/
 
 ## Skills
-- Technical: SQL, Python, R, Microsoft Office (all you can name), Machine Learning
+- Technical: Microsoft Excel, SQL, Python, R, Machine Learning
 - Data Visualization: Tableau, Powerpoint, Power BI
-- Financial: Financial Modeling, QuickBooks, Zoho Books, Power Automate
+- Financial: Financial Modeling, QuickBooks, SAP S/4 HANA 
 - Database Management Systems: AWS, MongoDB, PostgreSQL, Valentina Studio, MySQL
 <!--
 **victoryilem2004/victoryilem2004** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
