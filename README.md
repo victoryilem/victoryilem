@@ -1,4 +1,4 @@
-## About me 👩🏾‍🎓
+## About me 
 
 I'm an analyst with a strong background in accounting, finance, and business analytics. I enjoy turning complex financial and operational data into actionable insights that drive better business decisions.
 
